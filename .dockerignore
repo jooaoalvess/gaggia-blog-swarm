@@ -1,0 +1,35 @@
+# VCS
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+.pytest_cache
+
+# Node (se houver)
+node_modules
+
+# IDE
+.vscode
+.idea
+
+# Credentials / env
+.env
+.env.*
+!.env.example
+*.credentials.json
+google-sheets-credentials.json
+
+# Dados locais que não devem ir na imagem
+output
+data/*.db
+data/*.db-journal
+
+# Build
+dist
+build
+*.egg-info
